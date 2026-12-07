@@ -46,13 +46,14 @@ The Student Result Management System is a simple web-based application developed
 
 📂 Project Structure
 
+```text
 Student-Result-Management-System/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-
+```
 ⚙️ How to Run the Project
 
 1. Download or clone this repository.
