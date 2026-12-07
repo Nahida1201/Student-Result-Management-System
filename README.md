@@ -20,14 +20,16 @@ The Student Result Management System is a simple web-based application developed
 - Display total students and class average.
 
 📊 Grading System
-80 and above A+
-70 – 79.99 A
-60 – 69.99 A-
-50 – 59.99 B
-40 – 49.99 C
-Below 40 F
+
+- 80 and above A+
+- 70 – 79.99 A
+- 60 – 69.99 A-
+- 50 – 59.99 B
+- 40 – 49.99 C
+- Below 40 F
 
 💾 Data Storage
+
 This project uses the browser's Local Storage to store student result information.
 Student records are saved automatically in the browser.
 Data remains stored even after refreshing the page.
@@ -35,6 +37,7 @@ Previously saved student results can be viewed again.
 No database or backend server is required.
 
 🛠️ Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
