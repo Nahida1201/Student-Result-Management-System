@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Student Result Management System</h2>
+    <h3>Add Student Result</h3>
+    <form id="resultForm">
+        <input type="text" id="studentName" placeholder="Student Name">
+        <input type="text" id="studentId" placeholder="Student ID">
+        <input type="number" id="english" placeholder="English Marks">
+        <input type="number" id="math" placeholder="Mathematics Marks">
+        <input type="number" id="computer" placeholder="Computer Marks">
+        <br>
+        <button type="submit">Add Student Result</button>
+    </form>
+    <p id="message"></p>
+    <div id="summary"></div>
+    <h3>Student Results</h3>
+    <div class="filters">
+        <input type="text" id="searchInput" placeholder="Search by name or ID">
+        <select id="gradeFilter">
+            <option value="All">All Grades</option>
+            <option value="A+">A+</option>
+            <option value="A">A</option>
+            <option value="A-">A-</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+            <option value="F">F</option>
+        </select>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th><th>ID</th><th>Total</th>
+                <th>Average</th><th>Grade</th><th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="resultTable"></tbody>
+    </table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
