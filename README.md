@@ -30,11 +30,11 @@ The Student Result Management System is a simple web-based application developed
 
 💾 Data Storage
 
-This project uses the browser's Local Storage to store student result information.
-Student records are saved automatically in the browser.
-Data remains stored even after refreshing the page.
-Previously saved student results can be viewed again.
-No database or backend server is required.
+- This project uses the browser's Local Storage to store student result information.
+- Student records are saved automatically in the browser.
+- Data remains stored even after refreshing the page.
+- Previously saved student results can be viewed again.
+- No database or backend server is required.
 
 🛠️ Technologies Used
 
